@@ -16,6 +16,7 @@ function updateClock() {
   week.innerText = moment().format('dddd');
 }
 
+
 toggle.addEventListener('click', () => {
   if (window.innerWidth <= 768) {
     menu.classList.toggle('active');
